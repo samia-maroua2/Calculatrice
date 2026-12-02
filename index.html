@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculatrice Rose</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="calculatrice">
+
+    <div class="ecran">
+      <div class="historique" id="historique"></div>
+      <div class="resultat" id="resultat">0</div>
+    </div>
+
+    <div class="touches">
+      <button class="fonction" data-action="clear">C</button>
+      <button class="fonction" data-action="delete">⌫</button>
+      <button class="fonction" data-action="percent">%</button>
+      <button class="operateur" data-operateur="/">÷</button>
+
+      <button data-nombre="7">7</button>
+      <button data-nombre="8">8</button>
+      <button data-nombre="9">9</button>
+      <button class="operateur" data-operateur="*">×</button>
+
+      <button data-nombre="4">4</button>
+      <button data-nombre="5">5</button>
+      <button data-nombre="6">6</button>
+      <button class="operateur" data-operateur="-">−</button>
+
+      <button data-nombre="1">1</button>
+      <button data-nombre="2">2</button>
+      <button data-nombre="3">3</button>
+      <button class="operateur" data-operateur="+">+</button>
+
+      <button class="zero" data-nombre="0">0</button>
+      <button data-action="decimal">.</button>
+      <button class="egal" data-action="equals">=</button>
+    </div>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
